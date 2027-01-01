@@ -1,16 +1,32 @@
-## Hi there 👋
+# Привет 👋 Меня зовут Zaomil
 
-<!--
-**Zaomil/Zaomil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Начинающий разработчик · Изучаю Rust · Пишу на JavaScript
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Навыки
+
+**Использую:**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Изучаю прямо сейчас:**
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+
+> 💡 **Rust** — начинающий уровень.
+
+---
+
+### 🚀 Мой проект
+
+**[finance-tracker](https://github.com/Zaomil/finance-tracker)** — проект, над которым я сейчас работаю.
+
+[![finance-tracker](https://img.shields.io/badge/Посмотреть%20проект-finance--tracker-blue?style=for-the-badge&logo=github)](https://github.com/Zaomil/finance-tracker)
+
+---
+
+### 📚 Что дальше?
+
+- Дойти до уверенного уровня в Rust (пока что я в начале этого пути).
+- Развивать **finance-tracker**.
